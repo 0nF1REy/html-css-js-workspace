@@ -2,28 +2,29 @@
 <html lang="pt-BR">
   <head>
     <title>07 - Misturador de Cores RGB</title>
-    <meta name="Author" content="Alan Ryan da Silva Domingues" />
-    <meta
-      name="description"
-      content="Misturador interativo de cores RGB."
-    />
+    <meta name="author" content="Alan Ryan da Silva Domingues" />
+    <meta name="description" content="Misturador interativo de cores RGB." />
     <meta
       name="keywords"
       content="RGB, cores, misturador de cores, HTML, CSS, JavaScript"
     />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090d18" />
+    <meta name="theme-color" content="#f0f8ff" />
     <meta http-equiv="Refresh" content="25; ../08_links" />
     <link rel="stylesheet" href="./styles/style.css" />
     <script src="./scripts/script.js" defer></script>
   </head>
   <body>
-    <main class="mixer">
-      <header class="mixer-header">
-        <h1>Misturador de Cores RGB</h1>
-      </header>
+    <header class="mixer-header">
+      <h1 class="header-title">Misturador de Cores RGB</h1>
+      <span class="header-subtitle">
+        Ajuste os canais RGB e crie suas próprias combinações de cores.
+      </span>
+      <hr class="divider" />
+    </header>
 
+    <main class="mixer">
       <section class="color-result">
         <div
           class="result-preview"
@@ -46,6 +47,8 @@
       </section>
 
       <section class="mixer-controls">
+        <h2 class="controls-title">Ajustar cores</h2>
+
         <label class="slider-control" for="red">
           <span class="slider-heading">
             <span class="slider-name">
@@ -84,9 +87,10 @@
 
         <label class="slider-control" for="blue">
           <span class="slider-heading">
-            <span class="slider-dot blue-dot"></span>
-            Azul
-          </span>
+            <span class="slider-name">
+              <span class="slider-dot blue-dot"></span>
+              Azul
+            </span>
             <output id="blue-value" for="blue">128</output>
           </span>
           <input
