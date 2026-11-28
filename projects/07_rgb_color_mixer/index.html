@@ -5,13 +5,12 @@
     <meta name="Author" content="Alan Ryan da Silva Domingues" />
     <meta
       name="description"
-      content="Explore o sistema de cores RGB, seus canais vermelho, verde e azul e a combinação de cores na tela."
+      content="Misturador interativo de cores RGB."
     />
     <meta
       name="keywords"
-      content="RGB, cores, sistema de cores, vermelho, verde, azul, HTML, CSS, JavaScript"
+      content="RGB, cores, misturador de cores, HTML, CSS, JavaScript"
     />
-    <meta http-equiv="Refresh" content="25; ../08_links" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#090d18" />
@@ -19,206 +18,91 @@
     <script src="./scripts/script.js" defer></script>
   </head>
   <body>
-    <header class="hero">
-      <p class="eyebrow">HTML · CSS · FUNDAMENTOS</p>
-      <h1>O universo das <span>cores</span></h1>
-      <p class="hero-description">
-        Três canais, infinitas possibilidades. Descubra como o vermelho, o verde
-        e o azul formam as cores que vemos nas telas.
-      </p>
-      <a class="hero-link" href="#rgb-lab"
-        >Explorar RGB <span aria-hidden="true">↓</span></a
-      >
-    </header>
+    <main class="mixer">
+      <header class="mixer-header">
+        <h1>Misturador de Cores RGB</h1>
+        <span class="status">Interativo</span>
+      </header>
 
-    <main>
-      <section class="rgb-section" aria-labelledby="rgb-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">01 / FUNDAMENTOS</p>
-            <h2 id="rgb-title">Os três canais</h2>
-          </div>
-          <p class="section-description">
-            RGB significa Red, Green e Blue: vermelho, verde e azul.
-          </p>
-        </div>
+      <section class="color-result">
+        <div
+          class="result-preview"
+          id="color-preview"
+          role="img"
+          aria-label="Prévia da cor RGB atual"
+        ></div>
 
-        <div class="channel-grid">
-          <article class="channel-card channel-red">
-            <div class="channel-top">
-              <span class="channel-letter">R</span>
-              <span class="channel-number">01</span>
-            </div>
-            <div class="color-preview" aria-hidden="true"></div>
-            <h3>Red <span>· Vermelho</span></h3>
-            <p>O primeiro canal do modelo RGB.</p>
-            <code>#FF0000</code>
-            <div class="channel-scale" aria-label="Vermelho no valor máximo">
-              <span></span>
-            </div>
-            <p class="channel-value">R: 255 · G: 0 · B: 0</p>
-          </article>
-
-          <article class="channel-card channel-green">
-            <div class="channel-top">
-              <span class="channel-letter">G</span>
-              <span class="channel-number">02</span>
-            </div>
-            <div class="color-preview" aria-hidden="true"></div>
-            <h3>Green <span>· Verde</span></h3>
-            <p>O segundo canal do modelo RGB.</p>
-            <code>#00FF00</code>
-            <div class="channel-scale" aria-label="Verde no valor máximo">
-              <span></span>
-            </div>
-            <p class="channel-value">R: 0 · G: 255 · B: 0</p>
-          </article>
-
-          <article class="channel-card channel-blue">
-            <div class="channel-top">
-              <span class="channel-letter">B</span>
-              <span class="channel-number">03</span>
-            </div>
-            <div class="color-preview" aria-hidden="true"></div>
-            <h3>Blue <span>· Azul</span></h3>
-            <p>O terceiro canal do modelo RGB.</p>
-            <code>#0000FF</code>
-            <div class="channel-scale" aria-label="Azul no valor máximo">
-              <span></span>
-            </div>
-            <p class="channel-value">R: 0 · G: 0 · B: 255</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="mixer-section" id="rgb-lab" aria-labelledby="mixer-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">02 / EXPERIMENTO</p>
-            <h2 id="mixer-title">Misture as cores</h2>
-          </div>
-          <p class="section-description">
-            Ajuste os canais e observe o resultado em tempo real.
-          </p>
-        </div>
-
-        <div class="mixer-layout">
-          <div class="mixer-controls">
-            <label class="slider-control" for="red">
-              <span class="slider-heading">
-                <span class="slider-name"
-                  ><span class="slider-dot red-dot"></span> Vermelho</span
-                >
-                <output id="red-value" for="red">128</output>
-              </span>
-              <input
-                id="red"
-                name="red"
-                type="range"
-                min="0"
-                max="255"
-                value="128"
-              />
-            </label>
-
-            <label class="slider-control" for="green">
-              <span class="slider-heading">
-                <span class="slider-name"
-                  ><span class="slider-dot green-dot"></span> Verde</span
-                >
-                <output id="green-value" for="green">128</output>
-              </span>
-              <input
-                id="green"
-                name="green"
-                type="range"
-                min="0"
-                max="255"
-                value="128"
-              />
-            </label>
-
-            <label class="slider-control" for="blue">
-              <span class="slider-heading">
-                <span class="slider-name"
-                  ><span class="slider-dot blue-dot"></span> Azul</span
-                >
-                <output id="blue-value" for="blue">128</output>
-              </span>
-              <input
-                id="blue"
-                name="blue"
-                type="range"
-                min="0"
-                max="255"
-                value="128"
-              />
-            </label>
-
-            <button class="reset-button" id="reset-color" type="button">
-              Restaurar valores
+        <div class="result-details">
+          <div class="hex-container">
+            <output id="hex-value">#808080</output>
+            <button class="copy-button" id="copy-color" type="button">
+              Copiar HEX
             </button>
           </div>
 
-          <div class="color-result">
-            <div
-              class="result-preview"
-              id="color-preview"
-              role="img"
-              aria-label="Prévia da cor RGB atual"
-            ></div>
-            <div class="result-details">
-              <div>
-                <span class="result-label">HEX</span>
-                <output id="hex-value">#808080</output>
-              </div>
-              <button class="copy-button" id="copy-color" type="button">
-                Copiar HEX
-              </button>
-            </div>
-            <p class="rgb-output" id="rgb-value">rgb(128, 128, 128)</p>
-            <p class="copy-status" id="copy-status" aria-live="polite"></p>
-          </div>
+          <p class="rgb-output" id="rgb-value">rgb(128, 128, 128)</p>
+          <p class="copy-status" id="copy-status" aria-live="polite"></p>
         </div>
       </section>
 
-      <section class="theory-section" aria-labelledby="theory-title">
-        <p class="eyebrow">03 / CONCEITO</p>
-        <h2 id="theory-title">Como funciona o RGB?</h2>
-        <p>
-          O RGB é um modelo de cores aditivo utilizado em telas. Cada canal pode
-          assumir um valor de 0 a 255. A combinação dos três canais determina a
-          cor exibida.
-        </p>
+      <section class="mixer-controls">
+        <label class="slider-control" for="red">
+          <span class="slider-heading">
+            <span class="slider-name">
+              <span class="slider-dot red-dot"></span>
+              Vermelho
+            </span>
+            <output id="red-value" for="red">128</output>
+          </span>
+          <input
+            id="red"
+            name="red"
+            type="range"
+            min="0"
+            max="255"
+            value="128"
+          />
+        </label>
 
-        <div class="theory-grid">
-          <article>
-            <span class="theory-symbol">0</span>
-            <h3>Valor mínimo</h3>
-            <p>Um canal com valor zero não contribui com luz para a mistura.</p>
-          </article>
-          <article>
-            <span class="theory-symbol">255</span>
-            <h3>Valor máximo</h3>
-            <p>
-              Um canal no máximo representa a intensidade mais alta daquele
-              componente.
-            </p>
-          </article>
-          <article>
-            <span class="theory-symbol">+</span>
-            <h3>Mistura aditiva</h3>
-            <p>
-              A combinação máxima de vermelho, verde e azul resulta em branco.
-            </p>
-          </article>
-        </div>
+        <label class="slider-control" for="green">
+          <span class="slider-heading">
+            <span class="slider-name">
+              <span class="slider-dot green-dot"></span>
+              Verde
+            </span>
+            <output id="green-value" for="green">128</output>
+          </span>
+          <input
+            id="green"
+            name="green"
+            type="range"
+            min="0"
+            max="255"
+            value="128"
+          />
+        </label>
+
+        <label class="slider-control" for="blue">
+          <span class="slider-heading">
+            <span class="slider-dot blue-dot"></span>
+            Azul
+          </span>
+            <output id="blue-value" for="blue">128</output>
+          </span>
+          <input
+            id="blue"
+            name="blue"
+            type="range"
+            min="0"
+            max="255"
+            value="128"
+          />
+        </label>
+
+        <button class="reset-button" id="reset-color" type="button">
+          Restaurar valores
+        </button>
       </section>
     </main>
-
-    <footer>
-      <p>Projeto 06 · Fundamentos de HTML e CSS</p>
-      <p>Desenvolvido por Alan Ryan da Silva Domingues</p>
-    </footer>
   </body>
 </html>

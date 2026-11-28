@@ -69,7 +69,7 @@ copyButton.addEventListener("click", async () => {
     copyStatus.textContent = `${hex} copiado para a área de transferência.`;
   } catch {
     copyStatus.textContent =
-      "Não foi possível copiar automaticamente. Selecione e copie o código HEX.";
+      "Não foi possível copiar automaticamente. Copie o código HEX manualmente.";
   }
 });
 
