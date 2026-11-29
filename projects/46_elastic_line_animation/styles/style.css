@@ -52,13 +52,19 @@ body {
   fill: none;
 }
 
+.elastic svg:nth-child(2) {
+  filter: blur(2px);
+}
+
 .elastic svg path {
   width: 100%;
   stroke: #ff0092;
   stroke-width: 10;
   stroke-linecap: round;
   d: path("M 10 80 Q 190 80 390 80");
-  animation: animate 2.5s linear infinite animateColor 2.5s linear infinite;
+  animation:
+    animate 2.5s linear infinite,
+    animateColor 2.5s linear infinite;
 }
 
 @keyframes animate {
@@ -130,7 +136,8 @@ body {
     transform: translateY(-72.5px);
   }
 
-  10%,11.5% {
+  10%,
+  11.5% {
     transform: translateY(-40px);
   }
 
