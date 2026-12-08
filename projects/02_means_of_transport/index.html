@@ -64,24 +64,10 @@
         </dl>
       </article>
     </main>
-    <footer class="timer" id="timer" role="status" aria-live="polite">
-      Redirecionando em 25 segundos...
-    </footer>
     <script>
-      let timeRemaining = 25;
-      const timerElement = document.getElementById("timer");
-
-      const countdown = setInterval(() => {
-        timeRemaining--;
-
-        if (timeRemaining > 0) {
-          timerElement.textContent = `Redirecionando em ${timeRemaining} segundos...`;
-        } else {
-          clearInterval(countdown);
-          timerElement.textContent = "Redirecionando agora...";
-          window.location.href = "../03_css_texto";
-        }
-      }, 1000);
+      setTimeout(() => {
+        window.location.href = "../03_css_texto";
+      }, 25000);
     </script>
   </body>
 </html>
