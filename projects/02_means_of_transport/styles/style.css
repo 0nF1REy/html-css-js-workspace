@@ -124,6 +124,16 @@ main {
   text-align: justify;
 }
 
+.footer {
+  width: min(100%, 1100px);
+  margin: 20px auto 0;
+  padding: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
 @media (max-width: 760px) {
   body {
     padding: 28px 20px;
