@@ -26,9 +26,3 @@ canvas {
   height: 100%;
   display: block;
 }
-
-@keyframes shine {
-  to {
-    background-position: -300% 0;
-  }
-}
