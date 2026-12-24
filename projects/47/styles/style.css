@@ -27,3 +27,42 @@ canvas {
   height: 100%;
   display: block;
 }
+
+.greeting {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0 5vw;
+  pointer-events: none;
+  user-select: none;
+}
+
+.greeting h1 {
+  margin: 0;
+  text-align: center;
+  line-height: 1.1;
+  font-weight: 700;
+  font-size: clamp(2.6rem, 11vw, 8rem);
+  background: linear-gradient(
+    300deg,
+    #ff2d3a,
+    #ff83cd,
+    #ffffff,
+    #f1d35b,
+    #ff2d3a
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.35));
+  animation: shine 8s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: -300% 0;
+  }
+}
