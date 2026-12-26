@@ -127,10 +127,13 @@ main {
   text-underline-offset: 3px;
 }
 
-footer {
-  padding: 15px 0;
+.footer {
+  width: min(100%, 1100px);
+  margin: 20px auto 0;
+  padding: 20px;
+  border-top: 1px solid var(--border);
   color: var(--text-muted);
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   text-align: center;
 }
 
