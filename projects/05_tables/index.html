@@ -14,6 +14,7 @@
     />
     <meta name="theme-color" content="#f0f8ff" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="25; url=../07_rgb_color_mixer" />
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
   <body>
@@ -196,24 +197,6 @@
         </div>
       </article>
     </main>
-    <footer class="timer" id="timer" role="status" aria-live="polite">
-      Redirecionando em 25 segundos...
-    </footer>
-    <script>
-      let timeRemaining = 25;
-      const timerElement = document.getElementById("timer");
-
-      const countdown = setInterval(() => {
-        timeRemaining--;
-
-        if (timeRemaining > 0) {
-          timerElement.textContent = `Redirecionando em ${timeRemaining} segundos...`;
-        } else {
-          clearInterval(countdown);
-          timerElement.textContent = "Redirecionando agora...";
-          window.location.href = "../07_rgb_color_mixer";
-        }
-      }, 1000);
-    </script>
+    <footer>Redirecionando em 25 segundos...</footer>
   </body>
 </html>
