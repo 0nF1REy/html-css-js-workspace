@@ -10,9 +10,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="refresh" content="25; url=../12_timed_grid_effect" />
     <link rel="stylesheet" href="./styles/style.css" />
+    <script src="./scripts/script.js" defer></script>
   </head>
   <body>
-    <!-- Cabeçalho -->
     <header>
       <h2 class="cabecalho-1">Módulo de HTML</h2>
       <span class="cabecalho-2"
@@ -20,8 +20,6 @@
       >
       <hr class="linha" />
     </header>
-
-    <!-- Conteúdo -->
     <main>
       <section>
         <div>
@@ -33,30 +31,9 @@
         </div>
       </section>
     </main>
-
-    <!-- Rodapé -->
     <footer>
       <small>&copy;2024 Alan Ryan</small>
     </footer>
-
     <div class="custom-cursor" id="customCursor"></div>
-
-    <script>
-      const cursor = document.getElementById("customCursor");
-      const image = document.querySelector(".os-mutantes");
-
-      window.addEventListener("mousemove", (e) => {
-        cursor.style.top = e.clientY + "px";
-        cursor.style.left = e.clientX + "px";
-      });
-
-      image.addEventListener("mouseenter", () => {
-        cursor.classList.add("cursor-hover");
-      });
-
-      image.addEventListener("mouseleave", () => {
-        cursor.classList.remove("cursor-hover");
-      });
-    </script>
   </body>
 </html>
