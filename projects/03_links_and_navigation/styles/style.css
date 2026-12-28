@@ -145,7 +145,17 @@ main {
 .yahoo-link:hover {
   background: var(--accent-light);
   border-color: var(--accent-light);
+}
+
+.card-content a[href*="texto-qualquer.zip"] {
+  background: #4b8061;
+  border-color: #4b8061;
   color: #fff;
+}
+
+.card-content a[href*="texto-qualquer.zip"]:hover {
+  background: #6b9b7d;
+  border-color: #6b9b7d;
 }
 
 .internal-links {
@@ -177,6 +187,28 @@ main {
   color: var(--accent);
 }
 
+.card-content .internal-links a[href="#segundo-paragrafo"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.card-content .internal-links a[href="#segundo-paragrafo"]:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.card-content .internal-links a[href="#terceiro-paragrafo"] {
+  border-color: #8b3a3a;
+  color: #8b3a3a;
+}
+
+.card-content .internal-links a[href="#terceiro-paragrafo"]:hover {
+  background: #8b3a3a;
+  border-color: #8b3a3a;
+  color: #fff;
+}
+
 .card-content p {
   margin: 1.5rem 0;
   color: var(--text-muted);
@@ -186,8 +218,16 @@ main {
   scroll-margin-top: 20px;
 }
 
-.card-content p:first-of-type {
+.card-content p:nth-of-type(3n + 1) {
+  color: var(--text-muted);
+}
+
+.card-content p:nth-of-type(3n + 2) {
   color: var(--accent);
+}
+
+.card-content p:nth-of-type(3n) {
+  color: #8b3a3a;
 }
 
 .footer {
