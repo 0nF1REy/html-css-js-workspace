@@ -1,0 +1,15 @@
+projects/15_aln_wiki/assets/icons/fontawesome/
+projects/18_business_card/assets/icons/fontawesome/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.ico
+*.otf
+*.ttf
+*.cur
+*.ani
+*.zip
+contexto.txt

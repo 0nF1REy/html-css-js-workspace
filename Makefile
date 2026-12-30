@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 
-.PHONY: help add status sync git-context
+.PHONY: help add status sync contexto send git-context
 
 help: ## Mostra os comandos disponíveis
 	@echo "Comandos disponíveis:"
@@ -25,6 +25,18 @@ sync: ## Sincroniza o repositório
 	@echo ""
 	@echo "▐▓▒░ Status atual do repositório:"
 	@git status
+
+contexto: ## Gera o arquivo contexto.txt com repomix
+	@echo "Limpando arquivo antigo..."
+	@rm -f contexto.txt
+	@echo "Gerando novo contexto..."
+	@npx --yes repomix --output contexto.txt
+	@echo "Pronto!"
+
+send: contexto ## Copia o contexto para o clipboard
+	@echo "Copiando para o clipboard..."
+	@cat contexto.txt | xclip -selection clipboard
+	@echo "Copiado! Agora é só colar."
 
 git-context: ## Gera contexto Git + Prompt AI para o clipboard
 	@echo "### AI INSTRUCTIONS ###" > context.tmp
