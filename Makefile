@@ -26,11 +26,15 @@ sync: ## Sincroniza o repositório
 	@echo "▐▓▒░ Status atual do repositório:"
 	@git status
 
-contexto: ## Gera o arquivo contexto.txt com repomix
+contexto: ## Gera o contexto do repositório ou de um projeto específico
 	@echo "Limpando arquivo antigo..."
 	@rm -f contexto.txt
 	@echo "Gerando novo contexto..."
-	@npx --yes repomix --output contexto.txt
+	@if [ -n "$(PROJECT)" ]; then \
+		npx --yes repomix "projects/$(PROJECT)" --output contexto.txt; \
+	else \
+		npx --yes repomix --output contexto.txt; \
+	fi
 	@echo "Pronto!"
 
 send: contexto ## Copia o contexto para o clipboard
